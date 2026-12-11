@@ -1,37 +1,38 @@
-# Sneak Snuck Pop Pup — 3D Stealth-Action Game
+# Echoes of Light — 2D Side-Scrolling Adventure
 
-A 3D stealth-action game built in Unity. Sneak past patrolling guards, collect keycards, weapons and supplies, and reach the exit without being spotted.
+A 2D side-scrolling adventure built in Unity, with melee and ranged combat, NPC dialogue, checkpoints and enemies that hunt you down.
 
-![Sneak Snuck Pop Pup gameplay](https://umiasanagi.github.io/hasif-portfolio/images/sneak-1.png)
+![Echoes of Light gameplay](https://umiasanagi.github.io/hasif-portfolio/images/echoes-1.png)
 
 ## ▶ Play it
 
-- **Download (Windows):** [latest release](../../releases/latest). Unzip the file, then run `SNEAK SNUCK POP PUP.exe`.
-- **itch.io:** [shibo-momotaro.itch.io/sneak-snuck-pop-pup](https://shibo-momotaro.itch.io/sneak-snuck-pop-pup)
+- **Download (Windows):** [latest release](../../releases/latest). Unzip the file, then run `Echoes of Light.exe`.
+- **itch.io:** [shibo-momotaro.itch.io/echoes-of-light](https://shibo-momotaro.itch.io/echoes-of-light)
 
 ## What I built
 
-- **Third-person movement:** camera-relative controls with smooth camera tracking and player rotation.
-- **Guard AI:** NavMesh patrol routes with line-of-sight raycasting to detect the player.
-- **Inventory & pickups:** keycards, pistol, bullets and medkits.
-- **Combat:** animator state machine for aiming and shooting, enemy health and ammo UI.
-- **Game flow:** main menu, pause menu and win/lose endings.
+- **Player controller:** responsive custom movement with double jump and animator state transitions (Idle, Run, Jump, Attack).
+- **Combat:** melee sword attacks, ranged projectiles and colour-coded health bars.
+- **Enemy AI:** patrols with line-of-sight tracking that follow the player.
+- **Progression:** checkpoint respawns, item collection and persistent unlocks.
+- **Story:** NPC dialogue system with a dialogue manager.
+- **Hazards:** environmental traps such as falling physics spikes.
 
 ## Screenshots
 
 | | |
 |---|---|
-| ![Level layout](https://umiasanagi.github.io/hasif-portfolio/images/sneak-2.png) | ![Gameplay](https://umiasanagi.github.io/hasif-portfolio/images/sneak-3.png) |
+| ![Level](https://umiasanagi.github.io/hasif-portfolio/images/echoes-2.png) | ![Gameplay](https://umiasanagi.github.io/hasif-portfolio/images/echoes-3.png) |
 
 ## Code
 
-The C# gameplay scripts are in [`Script/`](Script). Art, models and animations came from the Unity Asset Store and Mixamo, so they aren't included here because of their licences.
+The C# gameplay scripts are in [`Script/`](Script). Sprites and audio came from third-party asset packs, so they aren't included here because of their licences.
 
 ## Tech
 
-- Unity 2022.3.62f3
+- Unity 2022.3.61f1
 - C#
-- NavMesh, Animator, Physics
+- 2D Physics, Animator
 
 ## Author
 
